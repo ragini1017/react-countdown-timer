@@ -1,0 +1,1 @@
+# TODO Steps for Committing Project to GitHub\n\n- [x] Step 1: Install GitHub CLI (gh)\n- [x] Step 2: Initialize Git repository\n- [ ] Step 3: Configure Git identity\n- [ ] Step 4: Add all files and make initial commit\n- [ ] Step 5: Add remote origin\n- [ ] Step 6: Create blackboxai/ branch and push\n- [ ] Step 7: Create pull request\n\nProgress tracked here after each step.
